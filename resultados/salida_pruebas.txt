@@ -1,0 +1,23 @@
+test_archivo_inexistente (pruebas.PruebasDatos.test_archivo_inexistente) ... ok
+test_entrenamiento_y_prueba_no_se_mezclan (pruebas.PruebasDatos.test_entrenamiento_y_prueba_no_se_mezclan) ... ok
+test_falta_una_columna (pruebas.PruebasDatos.test_falta_una_columna) ... ok
+test_limpieza_quita_etiquetas_inconsistentes (pruebas.PruebasDatos.test_limpieza_quita_etiquetas_inconsistentes) ... ok
+test_no_hay_fuga_ni_variables_sensibles (pruebas.PruebasDatos.test_no_hay_fuga_ni_variables_sensibles) ... ok
+test_regla_gpa_en_las_fronteras (pruebas.PruebasDatos.test_regla_gpa_en_las_fronteras) ... ok
+test_archivos_generados (pruebas.PruebasModelo.test_archivos_generados) ... ok
+test_casos_representativos (pruebas.PruebasModelo.test_casos_representativos) ... ok
+test_cumple_objetivo_medible (pruebas.PruebasModelo.test_cumple_objetivo_medible) ... ok
+test_mas_faltas_no_mejora_la_clase (pruebas.PruebasModelo.test_mas_faltas_no_mejora_la_clase) ... ok
+test_probabilidades_suman_uno (pruebas.PruebasModelo.test_probabilidades_suman_uno) ... ok
+test_resultados_reproducibles (pruebas.PruebasModelo.test_resultados_reproducibles) ... ok
+test_supera_a_las_lineas_base (pruebas.PruebasModelo.test_supera_a_las_lineas_base) ... ok
+test_alumno_valido (pruebas.PruebasValidacion.test_alumno_valido) ... ok
+test_bordes_exactos_son_validos (pruebas.PruebasValidacion.test_bordes_exactos_son_validos) ... ok
+test_decimal_en_variable_entera (pruebas.PruebasValidacion.test_decimal_en_variable_entera) ... ok
+test_fuera_de_rango (pruebas.PruebasValidacion.test_fuera_de_rango) ... ok
+test_texto_en_lugar_de_numero (pruebas.PruebasValidacion.test_texto_en_lugar_de_numero) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.183s
+
+OK

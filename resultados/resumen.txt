@@ -1,0 +1,32 @@
+1. DATOS
+   filas originales: 2392  |  etiquetas inconsistentes descartadas: 168  |  filas finales: 2224
+   alumnos por clase: {'A': 71, 'B': 229, 'C': 360, 'D': 375, 'F': 1189}
+   entrenamiento: 1779  |  prueba: 445
+
+2. VALIDACION CRUZADA (5 pliegues, solo entrenamiento) - F1 macro
+   regresion_logistica    0.712 +/- 0.024
+   arbol_decision         0.541 +/- 0.026
+   bosque_aleatorio       0.656 +/- 0.018
+   modelo elegido: regresion_logistica
+
+3. CONJUNTO DE PRUEBA (datos nunca vistos)
+   modelo                 exactitud  f1_macro  recall_F
+   base_clase_mas_comun       0.535     0.139     1.000
+   base_regla_faltas          0.636     0.470     0.794
+   regresion_logistica        0.798     0.683     0.878  <- elegido
+   arbol_decision             0.694     0.553     0.815
+   bosque_aleatorio           0.766     0.619     0.899
+
+   Objetivo: f1_macro >= 0.6 y recall_F >= 0.85  ->  CUMPLE
+
+4. AUDITORIA DE SESGOS (exactitud por grupo)
+   Gender     0: 0.81 (n=217), 1: 0.79 (n=228)  |  brecha 0.02
+   Ethnicity  0: 0.83 (n=229), 1: 0.73 (n=82), 2: 0.73 (n=82), 3: 0.87 (n=52)  |  brecha 0.13
+
+5. CASOS REPRESENTATIVOS
+   Alumno constante                       esperado A        -> clase A (p=0.99)
+   Alumno en riesgo                       esperado F        -> clase F (p=1.00) ALERTA
+   Alumno intermedio                      esperado C o D    -> clase D (p=0.72)
+   Limite: extremos (0 h, 29 faltas)      esperado F        -> clase F (p=1.00) ALERTA
+   Limite: estudia 20 h pero 22 faltas    esperado dudoso   -> clase D (p=0.71)
+   Invalido: edad 30 y horas negativas    esperado rechazo  -> RECHAZADO: Age=30 fuera de rango [15, 18]; StudyTimeWeekly=-5.0 fuera de rango [0, 20]

@@ -1,0 +1,16 @@
+=== Alumno con pocas faltas y tutoria ===
+Datos del alumno (Enter = valor por defecto)
+  Edad (15-18) [16]:   Estudios de los padres (0 ninguno ... 4 posgrado) [2]:   Horas de estudio por semana (0-20) [10]:   Faltas en el ciclo (0-29) [10]:   Recibe tutoria (0 no / 1 si) [0]:   Apoyo de los padres (0 ninguno ... 4 muy alto) [2]:   Actividades extracurriculares (0/1) [0]:   Deportes (0/1) [0]:   Musica (0/1) [0]:   Voluntariado (0/1) [0]: 
+Clase predicha: A
+Probabilidad de cada clase:
+  A: 0.52 ###############
+  B: 0.45 #############
+  C: 0.03 
+  D: 0.00 
+  F: 0.00 
+codigo de salida: 0
+
+=== Entrada con texto ===
+Datos del alumno (Enter = valor por defecto)
+  Edad (15-18) [16]:   Estudios de los padres (0 ninguno ... 4 posgrado) [2]:   Horas de estudio por semana (0-20) [10]:   Faltas en el ciclo (0-29) [10]:   Recibe tutoria (0 no / 1 si) [0]:   Apoyo de los padres (0 ninguno ... 4 muy alto) [2]:   Actividades extracurriculares (0/1) [0]:   Deportes (0/1) [0]:   Musica (0/1) [0]:   Voluntariado (0/1) [0]: Entrada invalida: StudyTimeWeekly debe ser un numero
+codigo de salida: 2
